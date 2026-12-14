@@ -1,20 +1,20 @@
 name: Run
 on:
- push:
-  branches: ["main"]
+  push:
+    branches: ["main"]
 
 
 jobs:
- run:
-  runs-on:ubuntu-latest
-  steps:
-   -users:  actions/checkout@v4
-   -users: actions/setup-python@v5
-    with:
-     python-version:"3.11"
-  - run: pip install -r reqirements.txt
-  - run: python main.py
-  -users: actions/upload-artifact@v4
-   with:
-    name:output
-    pth: output/
+  run:
+    runs-on:ubuntu-latest
+    steps:
+     -users:  actions/checkout@v4
+     -users: actions/setup-python@v5
+       with:
+        python-version:"3.11"
+     - run: pip install -r reqirements.txt
+     - run: python main.py
+     -users: actions/upload-artifact@v4
+       with:
+        name:output
+        pth: output/
