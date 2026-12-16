@@ -23,6 +23,7 @@ plt.imshow(eq_img,cmap='gray', vmin=0 ,vmax = 255)
 plt.title("Equarlized (High Contrast)")
 plt.axis('off')
 plt.tight_layout()
+plt.savefig("output/histogram.png",dpi=150)
 plt.show()
 
 
