@@ -1,7 +1,7 @@
 import cv2 
 import matplotlib.pyplot as plt 
 
-img_bgr=cv2.imread("apple.jpg")
+img_bgr=cv2.imread("hsv.jpg")
 
 img_hsv = cv2.cvtColor(img_bgr,cv2.COLOR_BGR2HSV)
 
@@ -15,7 +15,7 @@ plt.title("original(RGB)")
 plt.axis("off")
 
 plt.subplot(2,2,2)
-plt.imshow(h,cmap="gray")
+plt.imshow(h,cmap="hsv")
 plt.title("HUE(H)")
 plt.axis("off")
 
