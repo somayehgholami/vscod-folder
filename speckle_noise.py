@@ -11,7 +11,7 @@ image = cv2.imread("apple.jpg")
 gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
 
 # 4. تبدیل تصویر به اعداد اعشاری و نرمال سازی
-gray = gray.astype(np.float32) / 255.0
+gray = gray.astype(np.float32)/255.0
 
 # 5. تعیین مشخصات نویز گاوسی
 mean = 0
@@ -27,7 +27,7 @@ noisy = gray + gray * noise
 noisy = np.clip(noisy, 0, 1)
 
 # 9. تبدیل تصویر نویزی به اعداد صحیح 0 تا 255
-noisy = (noisy * 255).astype(np.uint8)
+noisy = (noisy*255) .astype(np.uint8)
 
 # 10. اعمال فیلتر میانگین
 average = cv2.blur(noisy, (3, 3))
