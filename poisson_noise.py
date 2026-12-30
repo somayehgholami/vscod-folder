@@ -3,7 +3,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # 1. خواندن تصویر
-image = cv2.imread("apple.jpg")
+image = cv2.imread("images1.jpg")
 
 # 2. تبدیل تصویر رنگی به خاکستری
 gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
